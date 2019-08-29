@@ -14,4 +14,7 @@
 * Implementar un paginador con los números de las páginas
 ### Historia de usuario 5:
 * Utilizar paginación para que previamente se carguen en memoria la página anterior y la siguiente
-* Permitir el modo sin paginación y comparar el uso de memoria.
+* Mostrar el uso de memoria con este modo.
+### Historia de usuario 6:
+* Utilizar el modo sin paginación
+* Mostrar el uso de memoria de este modo
