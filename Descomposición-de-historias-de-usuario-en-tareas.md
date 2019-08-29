@@ -18,3 +18,4 @@
 ### Historia de usuario 6:
 * Utilizar el modo sin paginación
 * Mostrar el uso de memoria de este modo
+* Implementar un botón en interfaz para seleccionar este modo
