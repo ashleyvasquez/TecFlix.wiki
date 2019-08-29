@@ -1,9 +1,10 @@
 # Descomposición de historias de usuario en tareas
 ### Historia de usuario 1:
 * Extraer la información de las películas del archivo csv
+* Conectarse a IMDB para que extraiga los pósters de las películas
 * Implementar las tarjetas de las películas en la interfaz gráfica
 ### Historia de usuario 2:
-* Conectarse con la página web IMDB para que extraiga el póster y el trailer de las películas
+* Conectarse con la página web IMDB para que extraiga el trailer de las películas
 * Crear una nueva ventana donde se despliegue la información requerida
 ### Historia de usuario 3:
 * Lograr calcular dinámicamente la cantidad de tarjetas que caben en la interfaz gráfica cuando se hace zoom
